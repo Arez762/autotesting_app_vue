@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "14ee",
+      "username": "admin",
+      "email": "arez@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "c4c6",
+      "username": "rezz",
+      "email": "awd@gmail.com",
+      "password": "123"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cc8e",
+      "name": "pendidikan",
+      "userId": "c4c6"
+    },
+    {
+      "id": "4893",
+      "name": "pendidikan",
+      "userId": "14ee"
+    }
+  ],
+  "news": []
+}
