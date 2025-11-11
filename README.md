@@ -235,4 +235,5 @@ copyright 2025 creativeLabs Łukasz Holeczek.
 
 Code released under [the MIT license](https://github.com/coreui/coreui-free-react-admin-template/blob/main/LICENSE).
 #   a u t o t e s t i n g _ a p p _ v u e  
+ #   a u t o t e s t i n g _ a p p _ v u e  
  
